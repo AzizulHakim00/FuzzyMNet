@@ -1,0 +1,12 @@
+numpy
+pandas
+requests
+torch
+torchvision
+scikit-learn
+joblib
+matplotlib
+ipython
+Pillow
+openpyxl
+google-auth

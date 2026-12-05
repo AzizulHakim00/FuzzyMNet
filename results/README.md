@@ -1,0 +1,2 @@
+# Aggregate result inventory
+PAR_five_seed contains the saved summary, per-seed comparison and paired ablation CSVs. V2 contains the preliminary baseline comparison. V3A_local contains exploratory local comparison and paired ablation. These are aggregate tables. No participant records, private manifests, checkpoint locations or binary models are included. Original reports and complete artifacts remain in private research storage. See docs/RESULTS.md for the prior independent analysis and interpretation.
